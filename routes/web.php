@@ -5,6 +5,12 @@ use App\Http\Controllers\NavigasiController;
 use App\Http\Controllers\TrayekController;
 
 use App\Http\Controllers\StudentController;
+use App\Http\Controllers\MahasiswaController;
+
+Route::get('/form', [MahasiswaController::class, 'form']);
+Route::post('/simpan', [MahasiswaController::class, 'simpan']);
+Route::get('/daftar-mahasiswa', [MahasiswaController::class, 'daftar']);
+
 Route::get('/students', [StudentController::class, 'index'])->name('students.index');
 
 /*
